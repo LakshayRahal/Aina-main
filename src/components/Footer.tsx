@@ -80,19 +80,19 @@ const Footer: React.FC = () => {
                   <div className="w-10 h-10 bg-blue-100 rounded-xl flex items-center justify-center mr-4">
                     <Mail className="w-5 h-5 text-blue-600" />
                   </div>
-                  <span className="font-medium">contact@aina-security.com</span>
+                  <span className="font-medium">lakshay@aina-security.com</span>
                 </div>
                 <div className="flex items-center text-blue-200">
                   <div className="w-10 h-10 bg-green-100 rounded-xl flex items-center justify-center mr-4">
                     <Phone className="w-5 h-5 text-green-600" />
                   </div>
-                  <span className="font-medium">+1 (555) 123-AINA</span>
+                  <span className="font-medium">+91 79886xxxxx-AINA</span>
                 </div>
                 <div className="flex items-center text-blue-200">
                   <div className="w-10 h-10 bg-purple-100 rounded-xl flex items-center justify-center mr-4">
                     <MapPin className="w-5 h-5 text-purple-600" />
                   </div>
-                  <span className="font-medium">San Francisco, CA</span>
+                  <span className="font-medium">India</span>
                 </div>
               </div>
             </div>
